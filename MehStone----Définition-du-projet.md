@@ -1,7 +1,7 @@
 # MehStone plus dur que la pierre 
 
 ### infos projet
-- deadline 03/12/2018
+- deadline **03/12/2018**
 - 3 jours en cours
 - uniquement JAVAAAAAAA
 ### SCRUM (Définir des rôles)
