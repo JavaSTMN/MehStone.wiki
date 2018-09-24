@@ -5,15 +5,14 @@
   - Réaliser une carte
   - Visuel des cartes
   - interface graphique du jeu
-
-### MOTEUR
-
-  - Afficher le terrain de jeu
+1.   - Afficher le terrain de jeu
   - Créer un Deck
   - Afficher le jeu de carte pour chaque joueur
-  - prendre une carte
-  - Attaquer un joueur
-  - Afficher une carte
+  
+### MOTEUR
+  - Appliquer les effets d'une carte
+  - Gagner / Perdre la partie
+  - 
 
 ### CA TOURNE
 ### ACTION
