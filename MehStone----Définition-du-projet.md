@@ -19,3 +19,7 @@ THE GAME :
 - Hero , represent le joueur et a : HP / CLASS / and CLASS SKILL/POWER
 - SKILL => ABILITY THAT COST 2 CriSTALS AND CAN be uSED 1 FOIS PAR TOUR
    - ex mages => boule de feu => 1 degats 
+
+### Compte IceScrum
+- MeehStone
+- mehstoneAdmin
