@@ -10,3 +10,6 @@
 - **Dev(n)** : On sait pas
 - **ProductOwner(1)** : Interface Equipe - Client // Traduit les besoins client -> User Story, à la fin on a un "Increment" 
 
+
+
+User story : Calée sur 1 jour => chiffrée en heures
